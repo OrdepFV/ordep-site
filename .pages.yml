@@ -1,0 +1,38 @@
+content:
+  - name: videos
+    label: Videos
+    type: file
+    path: content/videos.json
+    format: json
+    fields:
+      - name: videos
+        label: Videos
+        description: "The first video in the list shows first in the carousel. The thumbnail comes from YouTube automatically."
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: YouTube link
+            type: string
+            required: true
+            description: "Example: https://www.youtube.com/watch?v=XXXXXXXXXXX"
+          - name: game
+            label: Game
+            type: select
+            required: true
+            options:
+              values:
+                - value: the-isle
+                  label: The Isle
+                - value: dayz
+                  label: DayZ
+                - value: ark
+                  label: ARK
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: channel
+            label: Channel
+            type: string
+            required: true
